@@ -1,3 +1,3 @@
 # EjemploGIT1
 Ejemplo 1 de git
-patata
+patatat
